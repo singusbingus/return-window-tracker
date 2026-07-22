@@ -1,0 +1,11 @@
+{
+  "dateKeywords": [
+    "return window",
+    "eligible through",
+    "return until",
+    "return item by",
+    "return closed"
+  ],
+  "orderIdPattern": "\\d{3}-\\d{7}-\\d{7}",
+  "defaultReturnDays": 30
+}
